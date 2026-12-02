@@ -14,6 +14,7 @@
 2. Facebook
 3. Instagram
 4. Reddit
+5. Objective-C (Its horrendous and repulsive, according to tccpp discord members and Humble himself)
 
 ## Stuff that doesn't suck buns (according to Nagisa):
 
