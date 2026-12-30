@@ -31,4 +31,4 @@ Yes rewrite everything in C to combat r\*st slop (J\*vascript and P\*P as well).
 Reminder: R\*st is meh!
 
 ## Credits
-[Nagisa](https://github.com/nagisalyfe) and [Humble](https://github.com/HumbleSeer42) (C) 2026 MIT License
+[Nagisa](https://github.com/nagisa-lyfe) and [Humble](https://github.com/HumbleSeer42) (C) 2026 MIT License
